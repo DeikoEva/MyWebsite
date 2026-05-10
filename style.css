@@ -33,3 +33,16 @@ footer {
     background-color: #ff99bb;
     color: white;
 }
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section, main h2 {
+    margin-bottom: 20px;
+}
+
+img {
+    margin: 10px;
+    border-radius: 10px;
+}
